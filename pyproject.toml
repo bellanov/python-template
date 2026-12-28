@@ -38,8 +38,8 @@ dev = [
 packages = ["samples/"]
 
 [project.urls]
-Homepage = "https://github.com/bellanov/python-samples"
-Issues = "https://github.com/bellanov/python-samples/issues"
+Homepage = "https://github.com/bellanov/python-template"
+Issues = "https://github.com/bellanov/python-template/issues"
 
 [tool.coverage.run]
 omit = [
